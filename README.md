@@ -13,7 +13,7 @@ Engineering Atlas is a self-contained, right-to-left learning website that conne
 Two topic tracks feed a shared lesson library. Browser-side interactions let the learner explore diagrams, practice idealized calculations and mark lesson progress locally.
 
 ```mermaid
-flowchart LR
+flowchart TD
     A["Track or keyword search"]:::input
     B["Search index and filters"]:::logic
     C["Analog electronics"]:::logic
