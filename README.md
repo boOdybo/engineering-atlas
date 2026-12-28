@@ -2,7 +2,7 @@
 
 **Interactive Arabic learning atlas for analog electronics, embedded systems and edge-AI foundations.**
 
-[Open the atlas](index.html) · [Analog track](analog.html) · [Embedded track](embedded.html) · [Arabic project guide](README_AR.md)
+[Explore the live Engineering Atlas →](https://boodybo.github.io/engineering-atlas/) · [Analog track](analog.html) · [Embedded track](embedded.html) · [Arabic project guide](README_AR.md)
 
 Engineering Atlas is a self-contained, right-to-left learning website that connects circuit fundamentals to firmware and system integration. It uses annotated diagrams, worked examples, short quizzes and browser-based calculators rather than requiring specialized simulation software.
 
